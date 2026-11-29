@@ -12,6 +12,9 @@ Source: https://www.latent.space/
 | esmfold2-the-bitter-lesson-is-coming-for-proteins-alex-rives.txt | ESM: The Bitter Lesson is Coming for Proteins | Alex Rives, BioHub | 2026-05-27 |
 | giving-agents-computers-ivan-burazin-daytona.txt | Giving Agents Computers | Ivan Burazin, CEO Daytona | 2026-05-21 |
 | railway-agent-native-cloud-jake-cooper.txt | Railway: The Agent-Native Cloud | Jake Cooper, Founder Railway | 2026-05-20 |
+| 2026-11-26-how-clay-builds-gtm-agents-jeff-barg.txt | How Clay Builds GTM Agents | Jeff Barg, Head of AI at Clay | 2026-11-26 |
+| 2026-11-27-ai-training-data-market-gabe-greenberg-g2i.txt | Inside the AI Training Data Market | Gabe Greenberg, CEO G2i | 2026-11-27 |
+| 2026-11-27-ainews-inside-exploding-coding-data-market.txt | AINews: Inside the Exploding Coding Data Market | swyx (AINews digest) | 2026-11-27 |
 
 ## Notes
 - Phase 7 scrape incomplete — continue from most recent working backward
