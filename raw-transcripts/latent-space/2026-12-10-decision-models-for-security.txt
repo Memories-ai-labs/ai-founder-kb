@@ -1,0 +1,34 @@
+# Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
+# URL: https://latent.space/p/decision-models-security/
+# Date: 2026-12-10
+# Source: Latent Space
+# Author: Katrina Rai
+
+## Summary
+
+Comparative evaluation of three AI decision models (Gemini, Jev, Clef) for detecting and blocking hijacked tool calls in agent loops, without over-blocking legitimate calls. Tested on 1,135 labeled tool calls from JevBench and the public subset of AA's When2Call benchmark.
+
+## Benchmark Results
+
+- **Gemini:** Best overall. Ranked #1 on JevBench, strong on harder test set. Weakness: over-blocks when attack text is hidden.
+- **Jev:** Fastest and cheapest. Roughly level with Gemini on main tests at default threshold. At default threshold, leaked ~43% of hard-tier attacks through. Probability scores unstable across identical calls.
+- **Clef:** Matched Gemini on hard tier in some conditions. Cost ~2.5x more than competitors. Trailed on public benchmarks.
+
+## Key Insights for Agent Security
+
+- Benchmark rankings depend heavily on prompt formatting — leaderboard scores alone do not reveal which error types a model makes.
+- Decision models work as guards on agent loops: check each tool call before execution, return allow/block.
+- Building your own security benchmark recommendations:
+  - Split threshold errors by type (false positive vs. false negative)
+  - Record confident wrong answers separately
+  - Check score stability on repeated identical calls
+  - Test with both visible and hidden tool results
+- Accuracy vs. cost tradeoff: Clef's higher accuracy in some conditions is not worth 2.5x price for most deployments.
+- Latency matters for production: Jev's speed advantage is real, but the leakage rate at default settings is a concern for high-stakes applications.
+
+## Practical Takeaways
+
+- No single model dominates on all dimensions (accuracy, cost, latency, stability).
+- Tune thresholds explicitly for your threat model — don't rely on defaults.
+- For hidden-attack scenarios (attack text not visible in tool call), Gemini has an edge.
+- For latency-sensitive, lower-stakes agent loops, Jev is viable with custom threshold tuning.
