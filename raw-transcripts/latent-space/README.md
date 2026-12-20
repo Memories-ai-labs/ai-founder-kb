@@ -16,6 +16,10 @@ Source: https://www.latent.space/
 | 2026-11-27-ai-training-data-market-gabe-greenberg-g2i.txt | Inside the AI Training Data Market | Gabe Greenberg, CEO G2i | 2026-11-27 |
 | 2026-11-27-ainews-inside-exploding-coding-data-market.txt | AINews: Inside the Exploding Coding Data Market | swyx (AINews digest) | 2026-11-27 |
 
+| 2026-12-18-atlassian-ceo-mike-cannon-brookes.txt | Dark Factories Are Total Bullshit | Mike Cannon-Brookes, Atlassian CEO | 2026-12-18 |
+| 2026-12-18-databricks-unity-ontology.txt | The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology | Richard MacManus | 2026-12-18 |
+| 2026-12-19-ainews-gpt-live-1-2.txt | AINews: Live Duplex AI from OpenAI, Google, and Thinking Machines | swyx (AINews digest) | 2026-12-19 |
+
 ## Notes
 - Phase 7 scrape incomplete — continue from most recent working backward
 - railway episode: show notes only (no full transcript available)
