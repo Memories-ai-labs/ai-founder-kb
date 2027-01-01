@@ -23,3 +23,8 @@ Source: https://www.latent.space/
 ## Notes
 - Phase 7 scrape incomplete — continue from most recent working backward
 - railway episode: show notes only (no full transcript available)
+| 2026-12-30-ainews-gemini-4-breach.txt | AINews: AI Engineer Europe Themes + Gemini 4 Breach | swyx (AINews digest) | 2026-12-30 |
+| 2026-12-30-commure-dhruv-parthasarathy.txt | How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure CTO | 2026-12-30 |
+| 2026-12-31-ainews-alibaba-qwen.txt | AINews: Alibaba ships Qwen Image 3.5 (#3) and Qwen Audio 4 (#1 TTS) | swyx (AINews digest) | 2026-12-31 |
+| 2026-12-31-2026-recap.txt | Creating Luck and Latent Space — 2026 Year in Review | swyx + Gergely Orosz (Pragmatic Engineer) | 2026-12-31 |
+| 2027-01-01-ainews-grok-5.txt | AINews: Grok 5 beats Neon, puts SpaceXSI back on the frontier | swyx (AINews digest) | 2027-01-01 |
